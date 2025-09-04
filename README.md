@@ -1,6 +1,5 @@
 # Twitter-Sentiment-Analysis
 
-This is a  project which I have done under the guidance of Dr. L. Bhera,IIT Kanpur, under a research internship.
 
 <b>Dataset Folder</b> contains the twitter tweets.
 <p>
